@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+.vscode/
+.idea/
+
+# Dataset and generated files
+/data/raw/
+/data/processed/
+*.npz
+*.npy
+
+# Results
+results/
+
+.DS_Store
+Thumbs.db
