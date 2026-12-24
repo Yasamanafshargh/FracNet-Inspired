@@ -2,8 +2,10 @@
 import os
 import numpy as np
 import pandas as pd
-from PIL import Image
 
+from PIL import Image, ImageFile
+
+ImageFile.LOAD_TRUNCATED_IMAGES = True
 import torch
 from torch.utils.data import Dataset, DataLoader
 from torchvision import models, transforms
